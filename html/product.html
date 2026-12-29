@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | Brew & Bite Café</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- Website Header -->
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <svg class="logo-icon"
+             xmlns="http://www.w3.org/2000/svg"
+             width="28" height="28"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+            <path d="M10 2v2" />
+            <path d="M14 2v2" />
+            <path d="M4 8h14v8a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4V8Z" />
+            <path d="M18 10h1a3 3 0 0 1 0 6h-2" />
+            <path d="M2 22h20" />
+        </svg>
+        Brew &amp; Bite
+    </a>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+
+    <a href="cart.html" class="header-cart">
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="21" height="21"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.8"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+
+        <span>Cart</span>
+        <span id="cartHeaderCount">0</span>
+    </a>
+
+    <a href="menu.html" class="header-button">Order Now</a>
+
+</div>
+</header>
+
+
+    
+
+<!-- Product Details Section -->
+<main>
+    <section class="detail-product-layout">
+
+        <div class="detail-product-image">
+            <img id="detailImage"
+                 src="../images/cappuccino.jpg"
+                 alt="Product image">
+        </div>
+
+        <div class="detail-product-info">
+
+            <p class="detail-product-category" id="detailCategory">
+                OUR SPECIALITY
+            </p>
+
+            <h1 id="detailName">Classic Cappuccino</h1>
+
+            <p class="detail-product-price" id="detailPrice">
+                Rs. 450
+            </p>
+
+            <p class="detail-product-description" id="detailDescription">
+                Enjoy our rich and creamy cappuccino, made with
+                freshly brewed espresso and perfectly steamed milk.
+            </p>
+
+            <h3>Ingredients</h3>
+
+            <ul class="detail-ingredients-list" id="detailIngredients">
+                <li>Freshly brewed espresso</li>
+                <li>Steamed milk</li>
+                <li>Milk foam</li>
+                <li>Cocoa powder topping</li>
+            </ul>
+
+            <div class="detail-quantity-control">
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity"
+                       min="1" value="1">
+            </div>
+
+            <div class="detail-product-actions">
+
+                <a href="order.html" class="detail-buy-button">
+                    Buy Now
+                </a>
+
+                <button type="button"
+        class="detail-cart-button"
+        id="addToCartBtn">
+    Add to Cart
+</button>
+
+            </div>
+
+            <p class="detail-product-note">
+                Freshly prepared with care at Brew &amp; Bite Café.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Keep your existing Related Products section here -->
+</main>
+
+
+    <!-- Keep your existing Related Products section here -->
+        
+<!-- Related Products Section -->
+<section class="related-products">
+
+    <div class="section-heading">
+        <p class="eyebrow">YOU MAY ALSO LIKE</p>
+        <h2>Related Products</h2>
+        <p>Discover more favourites from Brew & Bite Café.</p>
+    </div>
+
+    <div class="related-products-grid">
+
+        <!-- Iced Coffee -->
+        <article class="related-product-card">
+            <img src="../images/iced-coffee.jpg"
+                 alt="Refreshing iced coffee">
+
+            <div class="related-product-info">
+                <h3>Iced Coffee</h3>
+                <p>Chilled coffee served over ice for a refreshing café experience.</p>
+                <span class="related-product-price">Rs. 350</span>
+                <a href="product.html?id=iced-coffee"
+                   class="related-product-button">
+                    View Details
+                </a>
+            </div>
+        </article>
+
+        <!-- Caramel Frappuccino -->
+        <article class="related-product-card">
+            <img src="../images/frappuccino.jpg"
+                 alt="Creamy caramel frappuccino topped with whipped cream">
+
+            <div class="related-product-info">
+                <h3>Caramel Frappuccino</h3>
+                <p>A creamy, blended coffee drink with delicious caramel flavour.</p>
+                <span class="related-product-price">Rs. 450</span>
+                <a href="product.html?id=frappuccino"
+                   class="related-product-button">
+                    View Details
+                </a>
+            </div>
+        </article>
+
+        <!-- Cinnamon Rolls -->
+        <article class="related-product-card">
+            <img src="../images/cinnamon-rolls.jpg"
+                 alt="Freshly baked cinnamon rolls with icing">
+
+            <div class="related-product-info">
+                <h3>Cinnamon Rolls</h3>
+                <p>Soft, freshly baked rolls filled with cinnamon and topped with icing.</p>
+                <span class="related-product-price">Rs. 300</span>
+                <a href="product.html?id=cinnamon-rolls"
+                   class="related-product-button">
+                    View Details
+                </a>
+            </div>
+        </article>
+
+        <!-- Classic Bakery Favourites -->
+        <article class="related-product-card">
+            <img src="../images/bakery-items.jpg"
+                 alt="Assorted classic bakery pastries">
+
+            <div class="related-product-info">
+                <h3>Classic Bakery Favourites</h3>
+                <p>Enjoy classic bakery treats, from buttery croissants to delicious pastries.</p>
+                <span class="related-product-price">Rs. 500</span>
+                <a href="product.html?id=bakery-items"
+                   class="related-product-button">
+                    View Details
+                </a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+    </main>
+
+   
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Brew <span>&amp;</span> Bite</h2>
+            <p class="footer-tagline">
+                A little comfort in every cup.
+            </p>
+            <p>
+                Your cozy corner for freshly brewed coffee,
+                delicious bites, and memorable moments.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-hours">
+            <h3>Opening Hours</h3>
+            <p>Monday – Friday</p>
+            <span>9:00 AM – 10:00 PM</span>
+            <p>Saturday – Sunday</p>
+            <span>10:00 AM – 11:00 PM</span>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Get in Touch</h3>
+            <p>Email: hello@brewandbite.com</p>
+            <p>Phone: +92 300 0000000</p>
+            <p>Location: Your City, Pakistan</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Brew &amp; Bite Café. All rights reserved.</p>
+        <p>Made with care at Brew &amp; Bite.</p>
+    </div>
+</footer>
+
+
+    <script src="../js/script.js"></script>
+    
+<div id="cart-toast" class="cart-toast">
+    <span class="toast-icon">✓</span>
+    <span id="toast-message">Product added to cart!</span>
+</div>
+
+</body>
+</html>

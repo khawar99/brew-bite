@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Place Your Order | Brew & Bite Café</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- Website Header -->
+<header class="site-header">
+
+    <a href="index.html" class="logo">
+        <svg class="logo-icon"
+             xmlns="http://www.w3.org/2000/svg"
+             width="28" height="28"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+            <path d="M10 2v2" />
+            <path d="M14 2v2" />
+            <path d="M4 8h14v8a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4V8Z" />
+            <path d="M18 10h1a3 3 0 0 1 0 6h-2" />
+            <path d="M2 22h20" />
+        </svg>
+
+        Brew &amp; Bite
+    </a>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+   <div class="header-actions">
+
+    <a href="cart.html" class="header-cart">
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="21" height="21"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.8"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+
+        <span>Cart</span>
+        <span id="cartHeaderCount">0</span>
+    </a>
+
+    <a href="menu.html" class="header-button">Order Now</a>
+
+</div>
+
+</header>
+
+
+<!-- Main Order Section -->
+<main class="order-page">
+
+    <!-- Page Heading -->
+    <section class="order-heading">
+
+        <p class="section-label">BREW & BITE CAFÉ</p>
+
+        <h1>Place Your Order</h1>
+
+        <p>
+            Fresh flavours, prepared with care and delivered to you.
+        </p>
+
+    </section>
+
+
+    <!-- Order Form -->
+    <section class="order-container">
+
+        <form id="order-form">
+
+            <!-- Customer Information -->
+            <div class="form-section">
+
+                <h2>Customer Information</h2>
+
+                <div class="form-group">
+
+                    <label for="full-name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            autocomplete="tel"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="address">Delivery Address</label>
+
+                    <textarea
+                        id="address"
+                        name="address"
+                        rows="3"
+                        placeholder="Enter your complete delivery address"
+                        autocomplete="street-address"
+                        required
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- Order Information -->
+            <div class="form-section">
+
+                <h2>Order Information</h2>
+
+                <!-- Selected products will appear here -->
+                <div id="order-items">
+
+                    <!-- JavaScript will display order products here -->
+
+                </div>
+
+
+                <!-- Order Total -->
+                <div class="total-box">
+
+                    <span>Total Amount</span>
+
+                    <strong id="total-amount">Rs. 0</strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- Payment Options -->
+            <div class="form-section">
+
+                <h2>Payment Method</h2>
+
+                <div class="payment-options">
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="Cash on Delivery"
+                            required
+                        >
+
+                        <span>
+                            <strong>Cash on Delivery</strong>
+
+                            <small>
+                                Pay when your order arrives.
+                            </small>
+                        </span>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="Card Payment"
+                            required
+                        >
+
+                        <span>
+                            <strong>Card Payment</strong>
+
+                            <small>
+                                Simulation only — no real payment.
+                            </small>
+                        </span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- Submit Order -->
+            <button type="submit" class="order-submit">
+
+                Place Order
+
+            </button>
+
+
+            <!-- Form Note -->
+            <p class="form-note">
+
+                Your order is saved to our system. No real payment is processed.
+
+            </p>
+
+
+            <!-- Order Confirmation -->
+            <div
+                id="order-confirmation"
+                class="order-confirmation"
+                role="status"
+                aria-live="polite"
+                hidden
+            ></div>
+
+
+        </form>
+
+    </section>
+
+</main>
+
+
+<!-- Footer -->
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <h2>Brew <span>&amp;</span> Bite</h2>
+
+            <p class="footer-tagline">
+                A little comfort in every cup.
+            </p>
+
+            <p>
+                Your cozy corner for freshly brewed coffee,
+                delicious bites, and memorable moments.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+
+        <div class="footer-hours">
+
+            <h3>Opening Hours</h3>
+
+            <p>Monday – Friday</p>
+            <span>9:00 AM – 10:00 PM</span>
+
+            <p>Saturday – Sunday</p>
+            <span>10:00 AM – 11:00 PM</span>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Get in Touch</h3>
+
+            <p>Email: hello@brewandbite.com</p>
+            <p>Phone: +92 300 0000000</p>
+            <p>Location: Your City, Pakistan</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 Brew &amp; Bite Café. All rights reserved.
+        </p>
+
+        <p>Made with care at Brew &amp; Bite.</p>
+
+    </div>
+
+</footer>
+
+
+<!-- JavaScript -->
+<script src="../js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Details | Brew & Bite Café</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- Website Header -->
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <svg class="logo-icon"
+             xmlns="http://www.w3.org/2000/svg"
+             width="28" height="28"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+            <path d="M10 2v2" />
+            <path d="M14 2v2" />
+            <path d="M4 8h14v8a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4V8Z" />
+            <path d="M18 10h1a3 3 0 0 1 0 6h-2" />
+            <path d="M2 22h20" />
+        </svg>
+        Brew &amp; Bite
+    </a>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+
+    <a href="cart.html" class="header-cart">
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="21" height="21"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.8"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+
+        <span>Cart</span>
+        <span id="cartHeaderCount">0</span>
+    </a>
+
+    <a href="menu.html" class="header-button">Order Now</a>
+
+</div>
+</header>
+<main class="contact-page">
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+        <p class="contact-subtitle">WE'D LOVE TO HEAR FROM YOU</p>
+        <h1>Get In Touch</h1>
+        <p>
+            Have a question, feedback, or need assistance?
+            We're always happy to hear from you.
+        </p>
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+    <section class="contact-information">
+
+        <div class="contact-info-card">
+            <div class="contact-icon">📍</div>
+            <h3>Our Location</h3>
+            <p>Café Address, City, Pakistan</p>
+        </div>
+
+        <div class="contact-info-card">
+            <div class="contact-icon">☎</div>
+            <h3>Phone Number</h3>
+            <p>+92 XXX XXXXXXX</p>
+        </div>
+
+        <div class="contact-info-card">
+            <div class="contact-icon">✉</div>
+            <h3>Email Address</h3>
+            <p>hello@brewandbite.com</p>
+        </div>
+
+        <div class="contact-info-card">
+            <div class="contact-icon">◷</div>
+            <h3>Opening Hours</h3>
+            <p>Monday – Sunday</p>
+            <p>10:00 AM – 11:00 PM</p>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT FORMS -->
+    <section class="contact-forms-section">
+
+        <div class="contact-section-heading">
+            <p>LET'S CONNECT</p>
+            <h2>How Can We Help You?</h2>
+        </div>
+
+        <div class="contact-forms-grid">
+
+            <!-- GENERAL CONTACT FORM -->
+            <div class="contact-form-card">
+
+                <h3>Send Us a Message</h3>
+                <p class="form-description">
+                    Have a general question or suggestion?
+                    Send us a message.
+                </p>
+
+                <form id="contactForm">
+
+                    <div class="contact-form-group">
+                        <label for="contactName">Your Name</label>
+                        <input
+                            type="text"
+                            id="contactName"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="contactMessage">Your Message</label>
+                        <textarea
+                            id="contactMessage"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-submit-button">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- CUSTOMER SUPPORT FORM -->
+            <div class="contact-form-card support-form-card">
+
+                <h3>Report a Problem</h3>
+                <p class="form-description">
+                    Experiencing an issue with an order or our services?
+                    Let us know so we can help.
+                </p>
+
+                <form id="supportForm">
+
+                    <div class="contact-form-group">
+                        <label for="supportName">Your Name</label>
+                        <input
+                            type="text"
+                            id="supportName"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="supportEmail">Email Address</label>
+                        <input
+                            type="email"
+                            id="supportEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="issueType">Type of Issue</label>
+                        <select id="issueType" name="issueType" required>
+                            <option value="">Select an issue</option>
+                            <option value="Order Problem">Order Problem</option>
+                            <option value="Product Complaint">Product Complaint</option>
+                            <option value="Payment Issue">Payment Issue</option>
+                            <option value="Service Feedback">Service Feedback</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="orderId">Order ID (Optional)</label>
+                        <input
+                            type="text"
+                            id="orderId"
+                            name="orderId"
+                            placeholder="Enter your order ID"
+                        >
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="problemDescription">Describe Your Problem</label>
+                        <textarea
+                            id="problemDescription"
+                            name="problem"
+                            rows="4"
+                            placeholder="Explain the issue..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-submit-button">
+                        Submit Complaint
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOCIAL MEDIA -->
+    <section class="contact-social-section">
+
+        <p>STAY CONNECTED</p>
+        <h2>Follow Us</h2>
+        <p>Follow Brew & Bite for updates, delicious treats and more.</p>
+
+        <div class="contact-social-links">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="Pinterest">Pinterest</a>
+        </div>
+
+    </section>
+
+</main>
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Brew <span>&amp;</span> Bite</h2>
+            <p class="footer-tagline">
+                A little comfort in every cup.
+            </p>
+            <p>
+                Your cozy corner for freshly brewed coffee,
+                delicious bites, and memorable moments.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-hours">
+            <h3>Opening Hours</h3>
+            <p>Monday – Friday</p>
+            <span>9:00 AM – 10:00 PM</span>
+            <p>Saturday – Sunday</p>
+            <span>10:00 AM – 11:00 PM</span>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Get in Touch</h3>
+            <p>Email: hello@brewandbite.com</p>
+            <p>Phone: +92 300 0000000</p>
+            <p>Location: Your City, Pakistan</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Brew &amp; Bite Café. All rights reserved.</p>
+        <p>Made with care at Brew &amp; Bite.</p>
+    </div>
+</footer>
+
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menue Details | Brew & Bite Café</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- Website Header -->
+<header class="site-header">
+    <a href="index.html" class="logo">
+        <svg class="logo-icon"
+             xmlns="http://www.w3.org/2000/svg"
+             width="28" height="28"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.7"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+            <path d="M10 2v2" />
+            <path d="M14 2v2" />
+            <path d="M4 8h14v8a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4V8Z" />
+            <path d="M18 10h1a3 3 0 0 1 0 6h-2" />
+            <path d="M2 22h20" />
+        </svg>
+        Brew &amp; Bite
+    </a>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+
+    <a href="cart.html" class="header-cart">
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="21" height="21"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.8"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+
+        <span>Cart</span>
+        <span id="cartHeaderCount">0</span>
+    </a>
+
+    <a href="menu.html" class="header-button">Order Now</a>
+
+</div>
+</header>
+
+<!-- Menu Section -->
+<section class="menu-section">
+
+    <div class="menu-heading">
+        <p class="eyebrow">EXPLORE OUR COLLECTION</p>
+        <h2>Something Delicious for Every Moment</h2>
+        <p>Find your favorite café treats and freshly prepared drinks.</p>
+    </div>
+
+
+    <!-- Search Bar -->
+    <div class="menu-search">
+        <input
+            type="text"
+            id="productSearch"
+            placeholder="Search your favorite product..."
+        >
+    </div>
+
+
+    <!-- Category Filters -->
+    <div class="menu-filters">
+
+        <button class="filter-btn active" data-category="all">
+            All
+        </button>
+
+        <button class="filter-btn" data-category="Coffee">
+            Coffee
+        </button>
+
+        <button class="filter-btn" data-category="Cold Drinks">
+            Cold Drinks
+        </button>
+
+        <button class="filter-btn" data-category="Hot Drinks">
+            Hot Drinks
+        </button>
+
+        <button class="filter-btn" data-category="Cakes">
+            Cakes
+        </button>
+
+        <button class="filter-btn" data-category="Pastries">
+            Pastries
+        </button>
+
+        <button class="filter-btn" data-category="Cookies">
+            Cookies
+        </button>
+
+        <button class="filter-btn" data-category="Muffins">
+            Muffins
+        </button>
+
+        <button class="filter-btn" data-category="Donuts">
+            Donuts
+        </button>
+
+        <button class="filter-btn" data-category="Bakery">
+            Bakery
+        </button>
+
+        <button class="filter-btn" data-category="Desserts">
+            Desserts
+        </button>
+
+    </div>
+
+
+    <!-- Product Count -->
+    <p class="product-count" id="productCount">
+        Showing 15 products
+    </p>
+
+
+    
+<!-- Menu Products -->
+<div class="popular-products menu-products" id="menuProducts">
+
+    <!-- Product 1 -->
+    <div class="popular-product-card" data-category="Coffee">
+        <img src="../images/signature-coffee.jpg" alt="Signature Coffee">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Coffee</span>
+            <h3 class="popular-product-name">Signature Coffee</h3>
+            <p>Rich, aromatic coffee prepared fresh for your perfect break.</p>
+            <span class="popular-product-price">Rs. 450</span>
+
+            <a href="product.html?id=signature-coffee"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=signature-coffee"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 2 -->
+    <div class="popular-product-card" data-category="Pastries">
+        <img src="../images/fresh-croissants.jpg" alt="Fresh Croissants">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Pastries</span>
+            <h3 class="popular-product-name">Fresh Croissants</h3>
+            <p>Golden, flaky pastries baked to bring warmth to your day.</p>
+            <span class="popular-product-price">Rs. 350</span>
+
+            <a href="product.html?id=fresh-croissants"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=fresh-croissants"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 3 -->
+    <div class="popular-product-card" data-category="Cakes">
+        <img src="../images/chocolate-cake.jpg" alt="Chocolate Cake">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Cakes</span>
+            <h3 class="popular-product-name">Chocolate Cake</h3>
+            <p>A rich chocolate treat for every sweet craving.</p>
+            <span class="popular-product-price">Rs. 550</span>
+
+            <a href="product.html?id=chocolate-cake"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=chocolate-cake"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 4 -->
+    <div class="popular-product-card" data-category="Coffee">
+        <img src="../images/cappuccino.jpg" alt="Classic Cappuccino">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Coffee</span>
+            <h3 class="popular-product-name">Classic Cappuccino</h3>
+            <p>Smooth espresso blended with steamed milk and creamy foam.</p>
+            <span class="popular-product-price">Rs. 400</span>
+
+            <a href="product.html?id=classic-cappuccino"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=classic-cappuccino"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 5 -->
+    <div class="popular-product-card" data-category="Cold Drinks">
+        <img src="../images/iced-coffee.jpg" alt="Iced Coffee">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Cold Drinks</span>
+            <h3 class="popular-product-name">Iced Coffee</h3>
+            <p>Refreshing chilled coffee served over ice.</p>
+            <span class="popular-product-price">Rs. 450</span>
+
+            <a href="product.html?id=iced-coffee"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=iced-coffee"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 6 -->
+    <div class="popular-product-card" data-category="Cold Drinks">
+        <img src="../images/frappuccino.jpg" alt="Caramel Frappuccino">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Cold Drinks</span>
+            <h3 class="popular-product-name">Caramel Frappuccino</h3>
+            <p>A creamy blended coffee with delicious caramel flavor.</p>
+            <span class="popular-product-price">Rs. 550</span>
+
+            <a href="product.html?id=frappuccino"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=frappuccino"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 7 -->
+    <div class="popular-product-card" data-category="Pastries">
+        <img src="../images/cinnamon-rolls.jpg" alt="Cinnamon Rolls">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Pastries</span>
+            <h3 class="popular-product-name">Cinnamon Rolls</h3>
+            <p>Soft, freshly baked rolls filled with sweet cinnamon.</p>
+            <span class="popular-product-price">Rs. 350</span>
+
+            <a href="product.html?id=cinnamon-rolls"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=cinnamon-rolls"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 8 -->
+    <div class="popular-product-card" data-category="Bakery">
+        <img src="../images/bakery-items.jpg" alt="Classic Bakery Favorites">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Bakery</span>
+            <h3 class="popular-product-name">Classic Bakery Favorites</h3>
+            <p>A delightful selection of our classic freshly baked treats.</p>
+            <span class="popular-product-price">Rs. 450</span>
+
+            <a href="product.html?id=bakery-items"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=bakery-items"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 9 -->
+    <div class="popular-product-card" data-category="Cookies">
+        <img src="../images/chocolate-chip-cookies.jpg" alt="Chocolate Chip Cookies">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Cookies</span>
+            <h3 class="popular-product-name">Chocolate Chip Cookies</h3>
+            <p>Freshly baked cookies loaded with delicious chocolate chips.</p>
+            <span class="popular-product-price">Rs. 250</span>
+
+            <a href="product.html?id=chocolate-chip-cookies"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=chocolate-chip-cookies"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 10 -->
+    <div class="popular-product-card" data-category="Desserts">
+        <img src="../images/red-velvet-cupcake.jpg" alt="Red Velvet Cupcake">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Desserts</span>
+            <h3 class="popular-product-name">Red Velvet Cupcake</h3>
+            <p>Soft red velvet sponge topped with creamy frosting.</p>
+            <span class="popular-product-price">Rs. 300</span>
+
+            <a href="product.html?id=red-velvet-cupcake"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=red-velvet-cupcake"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 11 -->
+    <div class="popular-product-card" data-category="Muffins">
+        <img src="../images/blueberry-muffins.jpg" alt="Blueberry Muffins">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Muffins</span>
+            <h3 class="popular-product-name">Blueberry Muffins</h3>
+            <p>Soft and fluffy muffins filled with juicy blueberries.</p>
+            <span class="popular-product-price">Rs. 320</span>
+
+            <a href="product.html?id=blueberry-muffins"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=blueberry-muffins"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 12 -->
+    <div class="popular-product-card" data-category="Donuts">
+        <img src="../images/chocolate-donut.jpg" alt="Chocolate Donut">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Donuts</span>
+            <h3 class="popular-product-name">Chocolate Donut</h3>
+            <p>A fluffy donut covered with smooth chocolate glaze.</p>
+            <span class="popular-product-price">Rs. 220</span>
+
+            <a href="product.html?id=chocolate-donut"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=chocolate-donut"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 13 -->
+    <div class="popular-product-card" data-category="Cakes">
+        <img src="../images/classic-cheesecake.jpg" alt="Classic Cheesecake">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Cakes</span>
+            <h3 class="popular-product-name">Classic Cheesecake</h3>
+            <p>Creamy cheesecake with a delicious buttery biscuit base.</p>
+            <span class="popular-product-price">Rs. 500</span>
+
+            <a href="product.html?id=classic-cheesecake"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=classic-cheesecake"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 14 -->
+    <div class="popular-product-card" data-category="Pastries">
+        <img src="../images/apple-pie.jpg" alt="Apple Pie">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Pastries</span>
+            <h3 class="popular-product-name">Apple Pie</h3>
+            <p>Golden pastry filled with sweet cinnamon-spiced apples.</p>
+            <span class="popular-product-price">Rs. 400</span>
+
+            <a href="product.html?id=apple-pie"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=apple-pie"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+
+    <!-- Product 15 -->
+    <div class="popular-product-card" data-category="Hot Drinks">
+        <img src="../images/classic-hot-chocolate.jpg" alt="Classic Hot Chocolate">
+
+        <div class="popular-product-info">
+            <span class="menu-category">Hot Drinks</span>
+            <h3 class="popular-product-name">Classic Hot Chocolate</h3>
+            <p>Rich and smooth chocolate drink served warm.</p>
+            <span class="popular-product-price">Rs. 380</span>
+
+            <a href="product.html?id=classic-hot-chocolate"
+               class="popular-product-button">View Details</a>
+
+            <a href="product.html?id=classic-hot-chocolate"
+               class="popular-product-button menu-buy-button">Buy Now</a>
+        </div>
+    </div>
+
+</div>
+
+
+
+    <!-- No Results Message -->
+    <p class="no-products" id="noProducts">
+        No products found. Try another search.
+    </p>
+
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Brew <span>&amp;</span> Bite</h2>
+            <p class="footer-tagline">
+                A little comfort in every cup.
+            </p>
+            <p>
+                Your cozy corner for freshly brewed coffee,
+                delicious bites, and memorable moments.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-hours">
+            <h3>Opening Hours</h3>
+            <p>Monday – Friday</p>
+            <span>9:00 AM – 10:00 PM</span>
+            <p>Saturday – Sunday</p>
+            <span>10:00 AM – 11:00 PM</span>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Get in Touch</h3>
+            <p>Email: hello@brewandbite.com</p>
+            <p>Phone: +92 300 0000000</p>
+            <p>Location: Your City, Pakistan</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Brew &amp; Bite Café. All rights reserved.</p>
+        <p>Made with care at Brew &amp; Bite.</p>
+    </div>
+</footer>
+
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

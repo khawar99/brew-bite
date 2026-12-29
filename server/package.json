@@ -1,0 +1,17 @@
+{
+  "name": "brew-and-bite-server",
+  "version": "1.0.0",
+  "description": "Serves the Brew & Bite Cafe website and stores customer orders in PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.4.1",
+    "pg": "^8.13.1"
+  }
+}
